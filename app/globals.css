@@ -38,3 +38,6 @@ nav{display:flex;flex-wrap:wrap;gap:.25rem 1.4rem}nav a{color:var(--c700);text-d
 .form{display:grid;gap:1rem}.form label{display:grid;gap:.3rem;font-weight:500}.form input,.form textarea{font:inherit;padding:.75rem 1rem;border:2px solid var(--g300);border-radius:12px;background:var(--paper)}
 .hp{position:absolute;left:-9999px}.err{color:#a3261b}.ok{color:var(--g700)}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+.card-art,.post-art{overflow:hidden}
+.cover{object-fit:cover}
+.post-art{height:clamp(240px,45vw,420px)}
