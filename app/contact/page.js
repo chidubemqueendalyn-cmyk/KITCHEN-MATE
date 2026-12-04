@@ -5,7 +5,7 @@ export default function Contact() {
   return (
     <section className="wrap narrow">
       <h1>Contact</h1>
-      <p>Request a recipe, correct a detail about a dish's origin, or say hello. You can also write to <a href={`mailto:${SITE.email}`}>{SITE.email}</a>.</p>
+      <p>Request a recipe, correct a detail about a dish&apos;s origin, or say hello. You can also write to <a href={`mailto:${SITE.email}`}>{SITE.email}</a>.</p>
       <ContactForm />
     </section>
   );
