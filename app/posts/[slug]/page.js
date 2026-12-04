@@ -2,6 +2,7 @@ import { notFound } from "next/navigation";
 import Link from "next/link";
 import Utensil from "@/components/Utensil";
 import { posts, getPost, SITE } from "@/lib/posts";
+import Image from "next/image";
 
 export const generateStaticParams = () => posts.map((p) => ({ slug: p.slug }));
 
@@ -24,7 +25,9 @@ export default async function Post({ params }) {
   return (
     <article className="wrap narrow post">
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
-      <div className={`post-art ${p.tone}`}><Utensil name={p.icon} size={140} /></div>
+            <div className={`post-art ${p.tone}`}>
+        {p.image ? <Image src={p.image} alt={p.title} fill priority sizes="760px" className="cover" /> : <Utensil name={p.icon} size={140} />}
+      </div>
       <h1>{p.title}</h1>
       <p className="lead">{p.excerpt}</p>
       <dl className="facts">
